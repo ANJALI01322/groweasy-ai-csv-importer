@@ -40,7 +40,7 @@ export default function Home() {
     try {
 
       const response = await fetch(
-        "http://localhost:5000/upload",
+        "https://groweasy-ai-csv-backend-v44s.onrender.com/upload",
         {
           method: "POST",
           body: formData,
